@@ -5,40 +5,35 @@ Every track is either dedicated to the public domain under **CC0 1.0**, marked *
 **US Government work** (US military band recordings). None of it is copyrighted, so playing it in a store needs
 no recurring license from ASCAP, BMI, SESAC or GMR.
 
-## Download the music
+## The music
 
-The MP3s are too large for a git repository (about 5.7 GB), so each folder is a ZIP file on the
-**[Releases page](../../releases/latest)**:
-
-| ZIP | Tracks | Hours | Size | Style |
+| Folder | Tracks | Hours | Size | Style |
 |---|---:|---:|---:|---|
-| `01-Ambient-and-Downtempo.zip` | 120 | 8.0 | 1.1 GB | Airy, unobtrusive soundscapes for luxury and niche fragrance counters |
-| `02-Chill-House-and-Lounge.zip` | 205 | 10.7 | 1.5 GB | Smooth lounge, chill-out, light jazz and lo-fi grooves for daytime traffic |
-| `03-Solo-Piano.zip` | 167 | 12.3 | 1.2 GB | Chopin (complete Musopen collection), Bach *Goldberg Variations*, Schubert sonatas, modern piano |
-| `04-Classical.zip` | 129 | 11.7 | 1.6 GB | String quartets and gentle orchestral works: Mozart, Brahms, Dvořák, Mendelssohn, Grieg, Smetana |
-| `05-Christmas.zip` | 36 | 2.1 | 0.26 GB | Instrumental carols and holiday tracks, including US Navy Band and US Marine Band recordings |
+| `01 Ambient & Downtempo/` | 120 | 8.0 | 1.1 GB | Airy, unobtrusive soundscapes for luxury and niche fragrance counters |
+| `02 Chill House & Lounge/` | 205 | 10.7 | 1.5 GB | Smooth lounge, chill-out, light jazz and lo-fi grooves for daytime traffic |
+| `03 Solo Piano/` | 167 | 12.3 | 1.2 GB | Chopin (complete Musopen collection), Bach *Goldberg Variations*, Schubert sonatas, modern piano |
+| `04 Classical/` | 129 | 11.7 | 1.6 GB | String quartets and gentle orchestral works: Mozart, Brahms, Dvořák, Mendelssohn, Grieg, Smetana |
+| `05 Christmas/` | 36 | 2.1 | 0.26 GB | Instrumental carols and holiday tracks, including US Navy Band and US Marine Band recordings |
 
-Unzip them all into the **same folder**. Each ZIP contains its music folder, its M3U playlist and a copy of the license record.
+All files are the original MP3s from their sources (mostly 320 kbps). The library totals about 5.7 GB.
 
-```
-Perfume-Outlet-Music/
-├── 01 Ambient & Downtempo/
-├── 02 Chill House & Lounge/
-├── 03 Solo Piano/
-├── 04 Classical/
-├── 05 Christmas/
-├── playlists/          ← open any .m3u in VLC, Windows Media Player, foobar2000, etc.
-│   └── 00 All Day Mix (no Christmas).m3u   ← shuffled mix of folders 01–04 (~43 h)
-└── License-Record.pdf  ← print one copy for each outlet
-```
+### Getting the files onto a store's player
+The repository is large, so GitHub's green **Code → Download ZIP** button may fail. Use one of these instead:
+- **GitHub Desktop** (simplest): *File → Clone repository*, then pick this repo.
+- **Command line:** `git clone https://github.com/Arnav12S/music-files.git`
+- **One folder only:** open the folder on github.com and download its files individually.
+
+Then open any playlist in `playlists/` with VLC, Windows Media Player, foobar2000 or similar.
+`00 All Day Mix (no Christmas).m3u` is a shuffled mix of folders 01–04 (about 43 hours).
 
 ## What's in this repository
 
 | Path | Contents |
 |---|---|
+| `01 …` to `05 …` | The MP3s, one folder per style |
+| `playlists/` | M3U playlists for each folder plus the all-day mix |
 | `catalog/tracks.csv` | Every track: folder, file name, artist, title, length, source, **track page URL (license proof)**, license, date the license was checked |
 | `license-proof/License-Record.pdf` | Printable license record listing every track and its proof URL. Keep a copy at each outlet |
-| `playlists/` | M3U playlists for each folder and an all-day mix (paths assume the folder layout above) |
 
 ## Sources
 
