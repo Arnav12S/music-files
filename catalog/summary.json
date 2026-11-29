@@ -1,0 +1,27 @@
+{
+ "01 Ambient & Downtempo": {
+  "tracks": 120,
+  "hours": 8.04,
+  "bytes": 1102187774
+ },
+ "02 Chill House & Lounge": {
+  "tracks": 205,
+  "hours": 10.7,
+  "bytes": 1512100712
+ },
+ "03 Solo Piano": {
+  "tracks": 167,
+  "hours": 12.34,
+  "bytes": 1240509048
+ },
+ "04 Classical": {
+  "tracks": 129,
+  "hours": 11.65,
+  "bytes": 1576941504
+ },
+ "05 Christmas": {
+  "tracks": 36,
+  "hours": 2.12,
+  "bytes": 259170633
+ }
+}
